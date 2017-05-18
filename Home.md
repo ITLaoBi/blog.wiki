@@ -2,6 +2,7 @@
 ----
 > 1. http://coolshell.cn/ 酷壳
 > 2. http://tech.meituan.com/ 美团点评技术团队
+> 3. http://www.jasongj.com/tags/Kafka/ 技术世界
 
 技术文章列表
 ----
