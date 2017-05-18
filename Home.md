@@ -1,6 +1,7 @@
 学习网站列表
 ----
 > 1. http://coolshell.cn/ 酷壳
+> 2. http://tech.meituan.com/ 美团点评技术团队
 
 技术文章列表
 ----
