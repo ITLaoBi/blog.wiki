@@ -6,3 +6,8 @@
 ----
 > 1. MySQL
 > * http://coolshell.cn/articles/1846.html MySQL性能优化的最佳20+条经验
+
+软件
+----
+PhalApi
+Gearman
