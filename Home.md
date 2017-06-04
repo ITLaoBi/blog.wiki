@@ -8,6 +8,8 @@
 ----
 > 1. MySQL
 > * http://coolshell.cn/articles/1846.html MySQL性能优化的最佳20+条经验
+> 2. 架构
+> * http://course.tuicool.com/course/details/58058e55a8269c2ff4e66591 淘宝开放平台海量订单时实同步与处理实践
 
 软件
 ----
