@@ -11,6 +11,7 @@
 > 2. 架构
 > * http://course.tuicool.com/course/details/58058e55a8269c2ff4e66591 淘宝开放平台海量订单时实同步与处理实践
 > * http://mp.weixin.qq.com/s?__biz=MzA5Nzc2NDAxMg==&mid=2649864289&idx=1&sn=b7e3277b49f24451369dbb393e2ae228&chksm=889ecfa2bfe946b48281d7c3991b9efc8c0bf99815f45af12f0327dc779d5ca7095d92d517cc&scene=0&utm_source=tuicool&utm_medium=referral 浅析京东实时数据平台—架构篇
+> * http://www.vccoo.com/v/7eb3f8 揭秘 | 为了双11，京东的技术竟然这么拼
 
 软件
 ----
