@@ -4,6 +4,7 @@
 > 2. http://tech.meituan.com/ 美团点评技术团队
 > 3. http://www.jasongj.com/tags/Kafka/ 技术世界
 > 4. http://www.woshipm.com/ 人人都是产品经理
+> 5. http://www.rabbitmq.com/getstarted.html RabbitMQ使用
 
 技术文章列表
 ----
