@@ -5,6 +5,7 @@
 > 3. http://www.jasongj.com/tags/Kafka/ 技术世界
 > 4. http://www.woshipm.com/ 人人都是产品经理
 > 5. http://www.rabbitmq.com/getstarted.html RabbitMQ使用
+> 6. http://blog.jobbole.com/96035/ 大型网站架构演化历程
 
 技术文章列表
 ----
