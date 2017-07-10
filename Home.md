@@ -6,6 +6,7 @@
 > 4. http://www.woshipm.com/ 人人都是产品经理
 > 5. http://www.rabbitmq.com/getstarted.html RabbitMQ使用
 > 6. http://blog.jobbole.com/96035/ 大型网站架构演化历程
+> 7. https://develop.aliyun.com/devtools?spm=5176.8289324.655212.1.7aeb90Kar4CD 开发者服务产品
 
 技术文章列表
 ----
