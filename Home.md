@@ -18,6 +18,7 @@
 > * http://www.vccoo.com/v/7eb3f8 揭秘 | 为了双11，京东的技术竟然这么拼
 > 3. Docker
 > * http://blog.csdn.net/qiyueqinglian/article/details/46559825 docker上fig问题Couldn't connect to Docker daemon at http+unix://var/run/docker.sock
+> * sudo docker run -p 80:80 --name mynginx -v $PWD/www:/www -v $PWD/conf/nginx.conf:/usr/local/nginx/nginx.conf -v $PWD/logs:/usr/local/wwwlogs -d nginx
 
 软件
 ----
