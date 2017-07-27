@@ -8,6 +8,7 @@
 > 6. http://blog.jobbole.com/96035/ 大型网站架构演化历程
 > 7. https://develop.aliyun.com/devtools?spm=5176.8289324.655212.1.7aeb90Kar4CD 开发者服务产品
 > 8. http://mp.weixin.qq.com/s/MFw7MTsmNewAYdsphnwgiQ
+> 9. http://mp.weixin.qq.com/s/9bQfxAhiUq_tdTHQCQbH5g
 
 技术文章列表
 ----
