@@ -38,4 +38,5 @@
 
 Docker
 ----
+> 0. http://blog.csdn.net/chszs/article/details/50658687
 > 1. docker run --name percona3306 -e MYSQL_ROOT_PASSWORD=123456 -d percona:latest
