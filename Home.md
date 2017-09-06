@@ -16,6 +16,7 @@
 > 14. http://blog.csdn.net/tengxing007/article/details/54138233 google flash player
 > 15. http://www.shack2.org/article/1417357815.html sql注入
 > 16. http://dl528888.blog.51cto.com/2382721/1034992 运维平台
+> 17. http://www.cnblogs.com/Leo_wl/p/5396804.html linux书
 
 技术文章列表
 ----
