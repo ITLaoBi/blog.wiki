@@ -57,3 +57,7 @@ Linux Soft
 > 3. virtualbox
 > 4. shutter
 > 5. 
+
+Linux Command
+----
+> 1. SVN锁定一个项目：find . -type f -print | grep -v '/.svn'|xargs svn lock
