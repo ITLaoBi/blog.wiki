@@ -72,3 +72,7 @@ UI
 > 1. http://www.imsdn.cn/operating-systems/windows-7/ MSDN我告诉你
 > 2. http://www.cnblogs.com/iosdev/archive/2013/07/29/3223232.html 小星星
 > 3. http://www.jianshu.com/p/104fa8b15d1e Git
+
+系统平台
+----
+> 1. http://www.8manage.cn/ CRM
