@@ -18,6 +18,7 @@
 > 16. http://dl528888.blog.51cto.com/2382721/1034992 运维平台
 > 17. http://www.cnblogs.com/Leo_wl/p/5396804.html linux书
 > 18. https://book.open-falcon.org/zh/intro/index.html open-falcon doc
+> 19. https://segmentfault.com/ 技术问题解答
 
 技术文章列表
 ----
