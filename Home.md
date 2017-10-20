@@ -86,3 +86,4 @@ VIM
 ----
 > 1. http://www.iplaysoft.com/vim.html
 > 2. http://www.cnblogs.com/zeushuang/archive/2012/11/16/2772830.html
+> 3. https://linux.cn/article-3314-1.html
