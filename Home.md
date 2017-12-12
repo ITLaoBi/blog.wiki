@@ -88,3 +88,7 @@ VIM
 > 2. http://www.cnblogs.com/zeushuang/archive/2012/11/16/2772830.html
 > 3. https://linux.cn/article-3314-1.html 如何将Vim打造成一个成熟的IDE 
 > 4. http://blog.csdn.net/hshl1214/article/details/50818994 VIM文本替换命令
+
+Nginx
+----
+> 1. http://www.cnblogs.com/aguncn/p/4179035.html nginx 多重判断
